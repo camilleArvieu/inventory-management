@@ -111,7 +111,10 @@ def analyze_vue(path, rel):
     s0 = blocks["script"][0] if blocks["script"] else 1
     for off, line in enumerate(script_lines):
         if ".getMonth(" in line:
-            context = "\n".join(script_lines[max(0, off - 6) : off + 1])
+            # Look on both sides: validation often follows the date construction
+            # (e.g. `const d = new Date(x)` / `getMonth()` / `if (isNaN(d))` guard
+            # a few lines later). A backward-only window gave a false positive.
+            context = "\n".join(script_lines[max(0, off - 6) : off + 7])
             if not re.search(r"isNaN|isValid|Number\.isNaN", context):
                 info["getmonth_without_validation"].append(s0 + off)
 

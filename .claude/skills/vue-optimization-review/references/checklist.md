@@ -3,6 +3,17 @@
 Work through each group against the files you read in full. A hit from `vue_facts.py` is a
 lead; confirm it in the file before it becomes a finding.
 
+## A0. Read the rule files first
+Read both the root `CLAUDE.md` and `client/CLAUDE.md` (if present) before reviewing. The
+client file holds the frontend conventions this review is measured against:
+- **Data Loading Pattern:** `loading`/`error` refs; set `error.value = null` at the start of
+  each load; try/catch/finally.
+- **Code Organization:** extract a component when the template is over 100 lines, logic over
+  150 lines, it is reused, or it has a distinct responsibility; create a composable for shared
+  state, reusable logic, or API interaction patterns.
+- Cite the rule by its heading when you report a violation. If `client/CLAUDE.md` does not
+  exist, say so in Coverage and use the root file only.
+
 ## A. Repo rules (from CLAUDE.md)
 - `v-for` keys must be unique and stable (`sku`, `month`, `id`), never the index. Script field:
   `index_or_missing_keys`.
