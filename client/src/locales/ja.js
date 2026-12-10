@@ -248,6 +248,41 @@ export default {
     tokyo: '東京'
   },
 
+  // Reports
+  reports: {
+    title: 'パフォーマンスレポート',
+    description: '四半期ごとの実績指標と月次トレンドを表示',
+    notAvailable: '該当なし',
+    loadError: 'レポートの読み込みに失敗しました',
+    monthLabel: '{year}年{month}',
+    chartAriaLabel: '月次売上の棒グラフ。{first}から{last}までの{count}か月分。最高売上: {peak}。',
+    quarterly: {
+      title: '四半期パフォーマンス',
+      quarter: '四半期',
+      totalOrders: '総注文数',
+      totalRevenue: '総収益',
+      avgOrderValue: '平均注文額',
+      fulfillmentRate: '充足率'
+    },
+    trend: {
+      title: '月次収益トレンド'
+    },
+    mom: {
+      title: '前月比分析',
+      month: '月',
+      orders: '注文数',
+      revenue: '収益',
+      change: '増減額',
+      growthRate: '成長率'
+    },
+    stats: {
+      totalRevenue: '総収益',
+      avgMonthlyRevenue: '月平均収益',
+      totalOrders: '総注文数',
+      bestQuarter: '最高実績の四半期'
+    }
+  },
+
   // Months
   months: {
     jan: '1月',
