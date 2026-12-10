@@ -1,0 +1,17 @@
+[
+  {"query": "can you go through client/src and tell me where the Vue views are duplicating logic that should be a composable", "should_trigger": true},
+  {"query": "the dashboard feels slow to load, review the vue components for performance problems", "should_trigger": true},
+  {"query": "audit my vue 3 components for reuse, i think we copy pasted the modal markup everywhere", "should_trigger": true},
+  {"query": "what should I extract into shared components in the frontend? ranked by effort pls", "should_trigger": true},
+  {"query": "check client/src against the rules in CLAUDE.md (v-for keys, date validation etc) and report anything off", "should_trigger": true},
+  {"query": "optimize the vue app, I don't know where to start", "should_trigger": true},
+  {"query": "are there any .vue files nobody imports anymore and any views that should be lazy loaded?", "should_trigger": true},
+  {"query": "Refactor the modals into a BaseModal.vue and update all six to use it", "should_trigger": false},
+  {"query": "add a dark mode toggle to the sidebar in App.vue", "should_trigger": false},
+  {"query": "the Orders table shows duplicate rows after I change the warehouse filter, why?", "should_trigger": false},
+  {"query": "review my PR for bugs before I merge", "should_trigger": false},
+  {"query": "make the FastAPI /api/orders endpoint faster, it is slow with the month filter", "should_trigger": false},
+  {"query": "write pytest tests for the backend inventory routes", "should_trigger": false},
+  {"query": "redesign the UI into a SaaS layout with a left sidebar", "should_trigger": false},
+  {"query": "explain how the filter system works in this app", "should_trigger": false}
+]

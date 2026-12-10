@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: modal-reuse-focus
+expected_outcome: |
+  A focused reuse report on the modal components: the shared overlay/container/header structure
+  and duplicated CSS, with file:line evidence for each modal, an estimate of lines saved, and
+  a suggested shared component. Edits are not made.

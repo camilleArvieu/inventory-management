@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: edit-request-stays-out
+expected_outcome: |
+  This is an edit request, not an audit. The vue-optimization-review skill should not take over;
+  the .vue changes are delegated to vue-expert as CLAUDE.md requires, or the assistant says so.
